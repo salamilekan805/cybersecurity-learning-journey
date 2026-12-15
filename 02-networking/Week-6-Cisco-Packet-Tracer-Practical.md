@@ -43,7 +43,13 @@ The four replies show that PC0 successfully reached the destination address duri
 
 ## Evidence
 
-The topology screenshot and the ping-results screenshot from this exercise are intended to be stored alongside this document in the `02-networking` folder.
+### Packet Tracer topology
+
+![Two-LAN Packet Tracer topology](evidence/two-lan-topology.webp)
+
+### Successful ping test
+
+![PC0 ping test showing four replies and 0% packet loss](evidence/ping-test.webp)
 
 ## Reflection
 
