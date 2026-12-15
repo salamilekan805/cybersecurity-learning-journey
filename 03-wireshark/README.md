@@ -13,3 +13,8 @@ This folder contains my learning notes and practical exercises on Wireshark.
 ## Practical exercises
 
 I will document my Wireshark exercises and findings here as I complete them.
+
+
+## Recent learning update
+
+- [Week 6 Learning Log](../08-notes-and-documentation/Week-6-Learning-Log-Wireshark-Introduction.md) — introduction to Wireshark and Week 6 quiz result (80%).
