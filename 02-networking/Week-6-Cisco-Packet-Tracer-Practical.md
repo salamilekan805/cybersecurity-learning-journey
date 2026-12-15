@@ -45,13 +45,12 @@ The four replies show that PC0 successfully reached the destination address duri
 
 ### Packet Tracer topology
 
-![Two-LAN Packet Tracer topology](evidence/two-lan-topology.webp)
+![Two-LAN Packet Tracer topology](<evidence/WhatsApp Image 2026-12-14 at 14.11.29.jpeg>)
 
 ### Successful ping test
 
-![PC0 ping test showing four replies and 0% packet loss](evidence/ping-test.webp)
+![PC0 ping test showing four replies and 0% packet loss](<evidence/WhatsApp Image 2026-12-14 at 14.13.26.jpeg>)
 
 ## Reflection
 
 This practical helped me connect the network diagram to a real connectivity test. The successful ping confirmed communication with the destination IP address in this Packet Tracer scenario.
-
